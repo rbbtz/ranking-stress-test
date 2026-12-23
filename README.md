@@ -1,2 +1,64 @@
-# ranking-stress-test
-See how easily a RICE priority list changes when the estimates are off
+# Ranking Stress Test
+
+**If the estimates are a little off, does the top of the roadmap change?**
+
+[Open the live page](https://rbbtz.github.io/ranking-stress-test/)
+
+![Table showing how often each idea lands in each place](docs/screenshot.png)
+
+The sample backlog is invented. Replace it with your own and it stays in your browser.
+
+## The problem
+
+RICE scores rank ideas by reach, impact, confidence and effort. The result looks exact. The inputs are guesses, and a list sorted by guesses can flip when one of them moves a little.
+
+In the sample, "Saved searches" ranks first. When estimates are usually within the set range, it stays first in only 43% of runs.
+
+## Who it is for
+
+**Primary user:** a product manager about to present a ranked list.
+
+**Job to be done:** before I commit the team, tell me which decisions are solid and which one estimate is worth checking.
+
+## What it does
+
+| Feature | Why it is there |
+|---|---|
+| Places table | Shows how often each idea lands in each place, so a close call looks like one |
+| Error slider | Teams differ in how well they estimate |
+| Number of ideas you can build | The decision is who makes the cut, and the exact order matters less |
+| What to find out first | Names the single estimate that would settle the list the most |
+
+## How it works
+
+Each run redraws reach, impact and effort at random, scores every idea and sorts the list. It does this 4,000 times. "Usually within 30%" means four times in five, and being too high is as likely as being too low.
+
+To find the estimate worth checking, it treats each one as exact in turn and measures how much more settled the cut line becomes.
+
+## Decisions
+
+- **Confidence stays fixed.** It already describes doubt, so varying it would count doubt twice.
+- **The same random seed every time.** The answer should change when the inputs change and at no other time.
+- **No combined "risk score".** A second mystery number would repeat the problem.
+
+## Limits
+
+- Errors are independent here. In real life, one team often underestimates all of its effort.
+- It tests the ranking and cannot tell you whether the ideas are good.
+- Not tested with users yet. I would measure how often a team changes what it researches after seeing the result.
+
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+```
+git clone https://github.com/rbbtz/ranking-stress-test
+cd ranking-stress-test
+node --test
+```
+
+## About
+
+I'm [Rob Betz](https://github.com/rbbtz), a product manager in Brooklyn. More of my work is on my GitHub page.
+
+MIT license.

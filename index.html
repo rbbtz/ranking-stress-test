@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ranking Stress Test</title><meta name="description" content="See how easily a RICE priority list changes when the estimates are off.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23143cbe'/%3E%3Cpath d='M6 9h20M6 16h14M6 23h8' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap"><link rel="stylesheet" href="src/style.css"></head>
+<body><main><p class="name">Ranking Stress Test</p><h1 id="headline"></h1><p id="sub"></p>
+<div class="controls"><label>Estimates are usually <b id="offtext"></b><input id="off" type="range" min="0" max="100" step="5"></label><label>We can build the <b id="picktext"></b><input id="picks" type="range" min="1" max="7" step="1"></label></div>
+<h2>Where each idea lands</h2><p>Each row adds up to 100. The numbers show how often an idea finishes in that place across 4,000 runs. The heavy line is the cut.</p><div class="scroll"><table id="out"></table></div>
+<div class="check"><h2>What to find out before you commit</h2><p id="check" aria-live="polite"></p></div>
+<h2>Your ideas</h2><p>Change any number, or replace the list with your own. It stays in this browser.</p><div class="scroll"><table id="ideas"></table></div><p class="buttons"><button id="add" type="button">Add an idea</button> <button id="reset" type="button">Back to the sample</button></p>
+<footer>The sample backlog is invented. Scores use RICE: reach times impact times confidence, divided by effort. The test varies reach, impact and effort. Confidence stays as entered because it already describes doubt.</footer></main>
+<script src="src/rank.js"></script><script src="src/app.js"></script></body></html>
