@@ -12,3 +12,7 @@ test('the simulation matches the exact answer for two ideas', () => {
   const cdf = (t) => { let s = 0; for (let u = -8; u < t; u += 0.001) s += Math.exp(-u * u / 2) * 0.001; return s / Math.sqrt(2 * Math.PI); }; assert.ok(Math.abs(a.first - cdf(z)) < 0.025);
 });
 test('"usually within 30%" covers four draws in five', () => assert.ok(Math.abs(Math.exp(1.2816 * R.spread(30)) - 1.3) < 1e-9));
+test('a months limit keeps going down the list for ideas that still fit', () => { const o = [{ i: 0, effort: 3 }, { i: 1, effort: 4 }, { i: 2, effort: 2 }]; assert.deepEqual(R.plan(o, { months: 5 }), [0, 2]); assert.deepEqual(R.plan(o, 2), [0, 1]); });
+test('one idea beats another as often as the other loses', () => { const r = R.simulate([x('a', 9, 1, 80, 1), x('b', 8, 1, 80, 1), x('c', 3, 1, 80, 1)], 40, 1); assert.ok(Math.abs(r[0].beats[1] + r[1].beats[0] - 1) < 1e-9); assert.equal(R.tooClose(r)[0].b.item.name, 'b'); });
+test('an estimate marked as checked never moves', () => { const items = [x('a', 9, 1, 80, 1), x('b', 8, 1, 80, 1)], sure = ['0:reach', '0:impact', '0:effort', '1:reach', '1:impact', '1:effort']; assert.equal(R.simulate(items, 80, 1, sure)[0].first, 1); });
+test('pasted rows survive tabs, commas in names and bad lines', () => { const r = R.fromText('Idea\tReach\tImpact\tConfidence\tEffort\nBulk edit\t900\t2\t80%\t2\nSearch, saved,4200,1,80,3\nbroken,1,2'); assert.deepEqual(r.map((y) => [y.name, y.reach, y.confidence]), [['Bulk edit', 900, 80], ['Search, saved', 4200, 80]]); });
