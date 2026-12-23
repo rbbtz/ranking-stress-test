@@ -4,7 +4,7 @@
 
 [Open the live page](https://rbbtz.github.io/ranking-stress-test/)
 
-![Table showing how often each idea lands in each place](docs/screenshot.png)
+![Eight ideas racing in the lanes of a running track](docs/screenshot.png)
 
 The sample backlog is invented. Replace it with your own and it stays in your browser.
 
@@ -28,12 +28,21 @@ In the sample, "Saved searches" ranks first. When estimates are usually within t
 | Error slider | Teams differ in how well they estimate |
 | Number of ideas you can build | The decision is who makes the cut, and the exact order matters less |
 | What to find out first | Names the single estimate that would settle the list the most |
+| One race at a time | A person who has watched the order change believes the table |
+| Limit by team time | Fills the plan until the months run out, which is how most teams decide |
+| Photo finishes | Names the pairs that the ranking cannot separate |
+| Mark a number as confirmed | Shows how much firmer the plan gets after the research is done |
+| Paste, link and decision note | Gets a real list in and a record of the decision out |
 
 ## How it works
 
 Each run redraws reach, impact and effort at random, scores every idea and sorts the list. It does this 4,000 times. "Usually within 30%" means four times in five, and being too high is as likely as being too low.
 
 To find the estimate worth checking, it treats each one as exact in turn and measures how much more settled the cut line becomes.
+
+## How the design works
+
+RICE is a ranking, and a ranking is a race. Each idea has a lane and a yellow bib. Yellow means it made the plan everywhere on the page. The race comes first and the table second, because the table answers a question that the race makes people ask.
 
 ## Decisions
 
