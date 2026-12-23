@@ -57,7 +57,7 @@
     const res = R.simulate(g, S.off, limit(), sureOf(g)).sort((a, b) => b.score - a.score), base = new Set(R.plan(res.map((r) => ({ i: r.i, effort: r.item.effort })), limit()));
     last = { g, res, base };
     const weak = res.filter((r) => base.has(r.i)).sort((a, b) => a.chosen - b.chosen)[0];
-    $('headline').textContent = `${res[0].item.name} ranks first and wins ${pct(res[0].first)} of races`;
+    $('headline').textContent = `Ranked first, ${res[0].item.name} wins ${pct(res[0].first)} of races`;
     $('sub').textContent = S.off === 0 ? 'With no error in the estimates, the order never changes. Raise the margin of error to see how firm it is.' : weak ? `${weak.item.name} is the shakiest pick. It makes ${planName()} in ${pct(weak.chosen)} of races.` : 'No idea fits in that much time.';
     const max = Math.max(...res.flatMap((r) => r.places)), lastIn = Math.max(...res.map((r, k) => (base.has(r.i) ? k : -1)));
     const head = el('tr'); head.append(el('th', 'Idea'), el('th', 'Score'), el('th', S.mode === 'm' ? 'Fits the plan' : `Makes the top ${S.picks}`), ...res.map((_, i) => el('th', i + 1, { className: 'n' })));
@@ -75,7 +75,7 @@
   }
   const FIELDS = [['name', 'Idea'], ['reach', 'Reach (people per quarter)'], ['impact', 'Impact (0.25 to 3)'], ['confidence', 'Confidence (%)'], ['effort', 'Effort (person-months)']];
   function editor() {
-    const head = el('tr'); FIELDS.forEach(([, l]) => head.append(el('th', l))); head.append(el('th', ''));
+    const head = el('tr'); FIELDS.forEach(([, l]) => head.append(el('th', l))); const last = el('th'); last.setAttribute('aria-label', 'Remove'); head.append(last);
     $('ideas').replaceChildren(head, ...S.items.map((x, i) => {
       const tr = el('tr');
       FIELDS.forEach(([k, l]) => {

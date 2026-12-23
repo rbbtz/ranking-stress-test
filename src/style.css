@@ -1,6 +1,6 @@
 /* A running track: blue surface, white lane lines, yellow bibs. Everything below it is the results sheet. */
 :root{--track:#1f5fb0;--deep:#174b8d;--bib:#ffd23c;--ink:#0d2038;--soft:#4c5f78;--line:#c6d3e3;color-scheme:light}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 Saira,system-ui,sans-serif}h1,h2,p{margin:0}button,input,textarea{font:inherit;color:inherit}:focus-visible{outline:3px solid #e0452b;outline-offset:2px}
+*{box-sizing:border-box}p{text-wrap:pretty}body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 Saira,system-ui,sans-serif}h1,h2,p{margin:0}button,input,textarea{font:inherit;color:inherit}:focus-visible{outline:3px solid #e0452b;outline-offset:2px}
 header{background:var(--track);color:#fff;padding:22px clamp(16px,4vw,56px) 24px}.name{font:700 21px/1.2 "Saira Condensed",sans-serif}h1{font:800 clamp(38px,6.4vw,84px)/.94 "Saira Condensed",sans-serif;margin:26px 0 12px;max-width:19ch;text-wrap:balance}#sub{font-size:19px;max-width:62ch}
 .track{background:var(--track);color:#fff;padding-bottom:22px}#lanes{border-bottom:3px solid #fff}
 .lane{position:relative;height:50px;border-top:3px solid #fff;overflow:hidden}.lane:nth-child(even){background:var(--deep)}
