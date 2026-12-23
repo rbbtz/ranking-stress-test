@@ -4,6 +4,8 @@
 
 [Open the live page](https://rbbtz.github.io/ranking-stress-test/)
 
+[![Test](https://github.com/rbbtz/ranking-stress-test/actions/workflows/test.yml/badge.svg)](https://github.com/rbbtz/ranking-stress-test/actions/workflows/test.yml)
+
 ![Eight ideas racing in the lanes of a running track](docs/screenshot.png)
 
 The sample backlog is invented. Replace it with your own and it stays in your browser.
@@ -63,7 +65,27 @@ Open `index.html` in a browser. There is nothing to install.
 ```
 git clone https://github.com/rbbtz/ranking-stress-test
 cd ranking-stress-test
-node --test
+npm test
+```
+
+## Quality checks
+
+GitHub Actions runs these on every change:
+
+| Check | Tool |
+|---|---|
+| Code style and common mistakes | [Biome](https://biomejs.dev) |
+| Calculations | Node's built-in test runner |
+| Every page in a real browser, at desktop and phone size | [Playwright](https://playwright.dev) |
+| Accessibility rules, WCAG 2.1 AA | [axe](https://github.com/dequelabs/axe-core) |
+
+The heaviest calculation runs in a Web Worker, so the page never freezes while it works.
+
+```
+npm install
+npm run lint
+npm test
+npm run e2e
 ```
 
 ## About
