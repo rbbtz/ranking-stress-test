@@ -4,7 +4,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f5fb0'/%3E%3Cpath d='M0 11h32M0 21h32' stroke='white' stroke-width='2'/%3E%3Ccircle cx='22' cy='16' r='4' fill='%23ffd23c'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://rbbtz.github.io/ranking-stress-test/"><meta name="author" content="Rob Betz"><meta property="og:type" content="website"><meta property="og:title" content="Ranking Stress Test"><meta property="og:description" content="Race your roadmap ideas 4,000 times and see which ones really belong at the top."><meta property="og:url" content="https://rbbtz.github.io/ranking-stress-test/"><meta property="og:image" content="https://rbbtz.github.io/ranking-stress-test/docs/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&family=Saira:wght@400;600&display=swap"><link rel="stylesheet" href="src/style.css"></head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&family=Saira:wght@400;600&display=swap"><link rel="stylesheet" href="src/style.css">
+<script defer blocking="render" src="src/rank.js"></script>
+<script defer blocking="render" src="src/app.js"></script>
+</head>
 <body>
 <header><p class="name">Ranking Stress Test</p><h1 id="headline"></h1><p id="sub"></p></header>
 <section class="track" aria-label="Race"><div id="lanes"></div>
@@ -19,4 +22,4 @@
 <p class="buttons"><button id="add" type="button">Add an idea</button><button id="paste" type="button" aria-expanded="false">Paste from a spreadsheet</button><button id="share" type="button">Copy a link to this list</button><button id="memo" type="button">Copy the decision note</button><button id="reset" type="button">Back to the sample</button> <span id="done" role="status"></span></p>
 <div id="pastebox" hidden><label for="rows">Columns: idea, reach, impact, confidence, effort</label><textarea id="rows" rows="5"></textarea><button id="usepaste" type="button">Use these rows</button></div></section>
 <footer>By <a href="https://github.com/rbbtz">Rob Betz</a>. <a href="https://github.com/rbbtz/ranking-stress-test">See the code</a>. The sample backlog is invented. Scores use RICE: reach times impact times confidence, divided by effort. Confidence stays as entered because it already describes doubt. Your list stays in this browser unless you copy a link.</footer></main>
-<script src="src/rank.js"></script><script src="src/app.js"></script></body></html>
+</body></html>
