@@ -138,7 +138,7 @@
         $('call').textContent = left
           ? `Race ${races}`
           : races === 1
-            ? `${g[o[0].i].name} wins this one. Yellow places make the plan.`
+            ? `${g[o[0].i].name} wins this one. Dark places make the plan.`
             : `Wins after ${races} races: ${tally}.`;
         if (left) frame = requestAnimationFrame(() => setTimeout(next, still ? 0 : 60));
       })(performance.now());
@@ -239,7 +239,7 @@
               title: `Place ${q + 1}: ${pct(p)} of races`,
             }),
             a = p / max;
-          td.style.background = `rgba(31,95,176,${a.toFixed(3)})`;
+          td.style.background = `rgba(0,122,194,${a.toFixed(3)})`;
           td.style.color = a > 0.55 ? '#fff' : '';
           tr.append(td);
         });
