@@ -44,7 +44,7 @@ To find the estimate worth checking, it treats each one as exact in turn and mea
 
 ## How the design works
 
-RICE is a ranking, and a ranking is a race. Each idea has a lane and a yellow bib. Yellow means it made the plan everywhere on the page. The race comes first and the table second, because the table answers a question that the race makes people ask.
+RICE is a ranking, and a ranking is a race. Each idea runs in its own flat color band, a nod to the program Otl Aicher led for the 1972 Munich Olympics. The race comes first and the table second, because the table makes sense once you have seen the order change. A dark place at the finish means the idea made the plan.
 
 ## Decisions
 
