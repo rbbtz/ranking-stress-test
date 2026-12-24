@@ -290,9 +290,7 @@
   function editor() {
     const head = el('tr');
     FIELDS.forEach(([, l]) => head.append(el('th', l)));
-    const last = el('th');
-    last.setAttribute('aria-label', 'Remove');
-    head.append(last);
+    head.append(el('th', 'Remove'));
     $('ideas').replaceChildren(
       head,
       ...S.items.map((x, i) => {
