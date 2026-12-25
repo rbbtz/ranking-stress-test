@@ -1,16 +1,16 @@
 /* Flat bands of sky, green, yellow, orange, violet and silver, after the program Otl Aicher led for the 1972 Munich Olympics. One band per idea. */
 :root {
-  --track: #0b2545;
-  --deep: #0b2545;
-  --bib: #ffd21f;
-  --ink: #0b2545;
-  --soft: #4b5b72;
-  --line: #cdd6df;
-  --sky: #7cc6ea;
-  --green: #9bd36a;
-  --orange: #ff9f45;
-  --violet: #c4a8ea;
-  --silver: #d3dae0;
+  --track: #253122;
+  --deep: #253122;
+  --bib: #f5ecc2;
+  --ink: #253122;
+  --soft: #55604f;
+  --line: #c9cfc4;
+  --sky: #a5c8d1;
+  --green: #9cc48f;
+  --orange: #f48067;
+  --violet: #f5ecc2;
+  --silver: #edefe8;
   color-scheme: light;
 }
 * {
@@ -40,30 +40,30 @@ textarea {
   color: inherit;
 }
 :focus-visible {
-  outline: 3px solid #e0452b;
+  outline: 3px solid #a63a22;
   outline-offset: 2px;
 }
 header {
-  color: var(--ink);
+  color: #fff;
   padding: 22px clamp(16px, 4vw, 56px) 34px;
   background:
     repeating-radial-gradient(
       circle at 100% 100%,
       var(--sky) 0 34px,
-      #fff 34px 40px,
+      var(--deep) 34px 40px,
       var(--green) 40px 74px,
-      #fff 74px 80px,
+      var(--deep) 74px 80px,
       var(--bib) 80px 114px,
-      #fff 114px 120px,
+      var(--deep) 114px 120px,
       var(--orange) 120px 154px,
-      #fff 154px 160px,
+      var(--deep) 154px 160px,
       var(--violet) 160px 194px,
-      #fff 194px 200px,
+      var(--deep) 194px 200px,
       var(--silver) 200px 234px,
-      #fff 234px 240px
+      var(--deep) 234px 240px
     )
     100% 100% / min(38vw, 474px) 100% no-repeat,
-    #fff;
+    var(--deep);
 }
 .name {
   font:
@@ -174,7 +174,7 @@ button {
   cursor: pointer;
 }
 button:hover {
-  background: #dff1fa;
+  background: #dbe9ed;
 }
 .starter button {
   border-color: #fff;
@@ -331,7 +331,7 @@ td {
   width: 100%;
   min-width: 74px;
   padding: 8px 10px;
-  border: 1.5px solid #7f91a8;
+  border: 1.5px solid #8b9484;
   border-radius: 2px;
 }
 #ideas input[type="checkbox"] {
@@ -341,7 +341,7 @@ td {
   accent-color: var(--track);
 }
 #ideas .sure input:not([type="checkbox"]) {
-  background: #e6eef8;
+  background: #edefe8;
   border-color: var(--track);
   font-weight: 600;
 }
@@ -366,7 +366,7 @@ td {
   width: 100%;
   padding: 10px;
   margin: 6px 0 10px;
-  border: 1.5px solid #7f91a8;
+  border: 1.5px solid #8b9484;
 }
 footer {
   color: var(--soft);
@@ -415,7 +415,7 @@ footer a {
         var(--violet) 80%
       )
       0 100% / 100% 14px no-repeat,
-      #fff;
+      var(--deep);
   }
   .lane {
     height: 48px;

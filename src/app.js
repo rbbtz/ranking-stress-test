@@ -239,7 +239,7 @@
               title: `Place ${q + 1}: ${pct(p)} of races`,
             }),
             a = p / max;
-          td.style.background = `rgba(0,122,194,${a.toFixed(3)})`;
+          td.style.background = `rgba(67,119,66,${a.toFixed(3)})`;
           td.style.color = a > 0.55 ? '#fff' : '';
           tr.append(td);
         });
